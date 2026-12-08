@@ -190,13 +190,13 @@ try{history.replaceState(null,'',cur?'#'+names[cur].toLowerCase():location.pathn
 if(scroll)document.querySelector('.wire-h').scrollIntoView({behavior:'smooth',block:'start'})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-beat-all]')){e.preventDefault();show(null,false);return}const b=e.target.closest('button[data-beat]');if(!b)return;e.preventDefault();show(cur===b.dataset.beat?null:b.dataset.beat,!b.closest('.beats'))});
 const h=keys[(location.hash||'').slice(1).toLowerCase()];if(h)show(h,false)})();</script><script>(()=>{const g=document.querySelector('.gauge');if(!g)return;const sv=g.querySelector('svg');if(!sv)return;
-const nd=[...sv.querySelectorAll('path')].find(p=>p.getAttribute('fill')==='currentColor'),arcs=[...sv.querySelectorAll('path[stroke-width="16"]')];
+const nd=sv.querySelector('.xm-tree')||[...sv.querySelectorAll('path')].find(p=>p.getAttribute('fill')==='currentColor'),stz=sv.querySelector('.xm-star'),arcs=[...sv.querySelectorAll('path[stroke-width="16"]')];
 const num=g.querySelector('.num'),lvn=g.querySelector('.lvn'),live=g.querySelector('.live'),chg=g.querySelector('.chg');if(!nd||!num||!lvn)return;
-const s0=+num.textContent,o={n:num.textContent,l:lvn.textContent,c:num.style.color,live:live&&live.innerHTML,op:arcs.map(a=>a.getAttribute('opacity'))};
+const s0=+num.textContent,o={st:stz&&stz.getAttribute('fill'),n:num.textContent,l:lvn.textContent,c:num.style.color,live:live&&live.innerHTML,op:arcs.map(a=>a.getAttribute('opacity'))};
 nd.style.transformBox='view-box';nd.style.transformOrigin='100px 92px';nd.style.transition='transform .18s ease-out';
-let on=false;const set=p=>{on=true;nd.style.transform='rotate('+((p[4]-s0)*1.8)+'deg)';num.textContent=p[4];lvn.textContent=p[5];num.style.color=lvn.style.color=p[3];
+let on=false;const set=p=>{on=true;nd.style.transform='rotate('+((p[4]-s0)*1.8)+'deg)';num.textContent=p[4];lvn.textContent=p[5];num.style.color=lvn.style.color=p[3];if(stz)stz.setAttribute('fill',p[3]);
 const z=Math.min(4,Math.floor(p[4]/20));arcs.forEach((a,i)=>a.setAttribute('opacity',i===z?'1':'.7'));if(live){live.textContent=p[6]+' ET';live.style.color='#5a5e65'}if(chg)chg.style.opacity='.25'};
-const back=()=>{if(!on)return;on=false;nd.style.transform='';num.textContent=o.n;lvn.textContent=o.l;num.style.color=lvn.style.color=o.c;arcs.forEach((a,i)=>a.setAttribute('opacity',o.op[i]));if(live){live.innerHTML=o.live;live.style.color=''}if(chg)chg.style.opacity=''};
+const back=()=>{if(!on)return;on=false;nd.style.transform='';num.textContent=o.n;lvn.textContent=o.l;num.style.color=lvn.style.color=o.c;if(stz)stz.setAttribute('fill',o.st);arcs.forEach((a,i)=>a.setAttribute('opacity',o.op[i]));if(live){live.innerHTML=o.live;live.style.color=''}if(chg)chg.style.opacity=''};
 document.querySelectorAll('.wk').forEach(w=>{const P=JSON.parse(w.dataset.pts||'[]'),W=+w.dataset.w,s=w.querySelector('svg');if(!P.length||!s||P[0].length<7)return;
 const near=e=>{const r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W;let lo=0,hi=P.length-1;while(hi-lo>1){const m=(lo+hi)>>1;(P[m][0]<x?lo=m:hi=m)}
 return Math.abs(P[lo][0]-x)<=Math.abs(P[hi][0]-x)?P[lo]:P[hi]};
