@@ -3,12 +3,12 @@
  "source": "Skynet-O-Meter",
  "url": "https://skynetometer.com/",
  "question": "How nervous should humanity be about AI today?",
- "score": 54,
+ "score": 59,
  "outOf": 100,
  "level": 3,
  "classification": "Uneasy",
- "change_24h": -3,
- "updated_at": "2026-12-09T11:13:39Z",
+ "change_24h": 0,
+ "updated_at": "2026-12-09T12:14:10Z",
  "stale_after_minutes": 150,
  "methodology_version": 5,
  "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
@@ -721,6 +721,10 @@
   {
    "t": "2026-12-09T11:13:39Z",
    "score": 54
+  },
+  {
+   "t": "2026-12-09T12:14:10Z",
+   "score": 59
   }
  ],
  "history_note": "Hourly readings for up to 7 days, from when the current formula started.",
