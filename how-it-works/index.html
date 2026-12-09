@@ -177,7 +177,7 @@ try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new For
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-setTimeout(()=>location.href='/thanks/',350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}));
+setTimeout(()=>location.href='/thanks/'+(m=>m?'?utm_source='+m[1]:'')(location.search.match(/[?&]utm_source=([a-z0-9_-]{1,40})/i)),350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}));
 if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
 const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 
