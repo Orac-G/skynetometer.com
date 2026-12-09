@@ -17,9 +17,9 @@ Machine's Perspective every morning at 7 am ET. Corrections are public.
 - [Embed it](https://skynetometer.com/embed/): widgets, badge and terms
 
 ## Archive
-- [Every day](https://skynetometer.com/archive/): a page per day with the 7 am reading, the Perspective and the day's news
-- [The Machine's Perspective](https://skynetometer.com/perspective/): every one, newest first
-- [Skynet-O-Meter Daily](https://skynetometer.com/daily/): every morning email
+- [Every day](https://skynetometer.com/archive/): newest first, each with its 7 am reading and Perspective; a page per day with the reading, the Perspective, the day's news and the newsletter sent that morning
+- [Calendar](https://skynetometer.com/archive/calendar/): the same days as a calendar of readings
+- [Records & data](https://skynetometer.com/how-it-works/records/): every hourly reading, the records and the data
 - [RSS](https://skynetometer.com/feed.xml)
 
 ## About
