@@ -52,6 +52,9 @@ const theme=["light","dark","auto"].includes(P.get("theme"))?P.get("theme"):"lig
 document.documentElement.dataset.theme=theme;
 const W=document.getElementById("w"); if(size!=="full")W.classList.add(size);
 const LINK="https://skynetometer.com/?ref=som-widget", NS="http://www.w3.org/2000/svg";
+// founder, Dec. 10, 2026: the outbound link names the format and the host site (from the browser, on click only; nothing is sent on load)
+const HOST=(()=>{try{const o=(location.ancestorOrigins&&location.ancestorOrigins[0])||document.referrer;return o?new URL(o).hostname.replace(/^www\./,""):""}catch(_){return""}})();
+const HREF=LINK.replace("ref=som-widget","ref=som-"+size)+(HOST?"&utm_campaign="+encodeURIComponent(HOST):"");
 const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n};
 const sv=(p,t,a)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);p.append(n);return n};
 let last=null;
@@ -88,7 +91,7 @@ function compact(s){   // founder, Dec. 10, 2026: Compact is the flagship (mocku
   rd.append(sc,lv,cd);bd.append(g,rd);
   const age=Date.now()-Date.parse(s.updated_at),stale=age>s.stale_after_minutes*6e4,ft=el("div","cft");
   ft.append(el("span",stale?"stale":null,stale?"Stale: "+ago(age)+" old":"Scored every hour"));
-  const a=el("a",null,"skynetometer.com");a.href=LINK;a.target="_blank";a.rel="noopener";ft.append(a);
+  const a=el("a",null,"skynetometer.com");a.href=HREF;a.target="_blank";a.rel="noopener";ft.append(a);
   W.append(hd,bd,ft);
 }
 function render(s){
@@ -112,7 +115,7 @@ function render(s){
     const ax=el("div","ax");ax.append(el("span",null,days?days+(days===1?" day ago":" days ago"):""),el("span",null,"now"));(size==="wide"?side:W).append(c,ax)}
   const age=Date.now()-Date.parse(s.updated_at),foot=el("div","foot");
   const when=el("span",age>s.stale_after_minutes*6e4?"stale":null,age>s.stale_after_minutes*6e4?"Stale: last updated "+ago(age)+" ago":"Updated "+new Date(s.updated_at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit",hourCycle:"h23"}));
-  const a=el("a",null,"skynetometer.com");a.href=LINK;a.target="_blank";a.rel="noopener";
+  const a=el("a",null,"skynetometer.com");a.href=HREF;a.target="_blank";a.rel="noopener";
   foot.append(when,a);W.append(foot);
 }
 function ok(s){return s&&Number.isInteger(s.score)&&s.score>=0&&s.score<=100&&s.level>=1&&s.level<=5&&!isNaN(Date.parse(s.updated_at))}
