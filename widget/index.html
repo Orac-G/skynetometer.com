@@ -37,6 +37,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:12px/1.35 var(-
 .cft{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .cft a{color:var(--muted);text-decoration:none}
 .msg{color:var(--muted);margin:auto;text-align:center}
+.w:not(.compact){border-color:var(--rule)}.w:not(.compact) .chd{margin-bottom:2px}.w:not(.compact) .q{margin-top:-2px}
 .wide .main{flex:1;min-height:0;align-items:stretch;gap:16px}.wide #g{width:170px;height:102px;align-self:center}
 .wide .side{display:flex;flex-direction:column;gap:3px}.wide .rd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .wide .rd .ch{margin:0}.wide #c{min-height:40px}
@@ -93,8 +94,8 @@ function compact(s){   // founder, Dec. 10, 2026: Compact is the flagship (mocku
 function render(s){
   if(size==="compact")return compact(s);
   W.replaceChildren();
-  const top=el("div","top");top.append(el("span","t","SKYNET-O-METER"));
-  if(size!=="compact"){const e=el("a","emb","Embed ↗");e.href="/embed/";e.target="_blank";e.rel="noopener";top.append(e)}
+  const top=el("div","chd");top.append(el("b",null,"SKYNET-O-METER"));   // founder, Dec. 10, 2026: Compact's masthead on Full and Wide (one family)
+  if(size!=="compact"){const e=el("a",null,"Embed ↗");e.href="/embed/";e.target="_blank";e.rel="noopener";top.append(e)}
   const q=el("div","q","How nervous should humanity be about AI today?");
   const main=el("div","main");
   const g=document.createElementNS(NS,"svg");g.id="g";g.setAttribute("role","img");g.setAttribute("aria-label",`${s.score} out of 100, ${s.classification}`);gauge(g,s.score,s.level);
