@@ -85,7 +85,8 @@ h2.rule small{font-weight:400;letter-spacing:0;text-transform:none;font-size:12.
 .note{font-size:12.5px;color:#5a5e65;border-left:3px solid #d6d9df;padding-left:10px;margin:4px 0 0}
 .quote .qm{font:700 34px/0 'Old Standard TT',Georgia,serif;color:#5a5e65;vertical-align:-9px;margin:0 3px 0 0}.quote .qm+small{margin-top:6px}   /* founder, Dec. 5, 2026: large quote marks, inline */
 .quote{text-align:left;font:italic 20px/1.5 'Old Standard TT',Georgia,serif;padding:14px 2px 0;margin:16px 0 0;border-top:1px solid #d6d9df}
-.lead-x{padding:18px 0;border-bottom:1px solid #d6d9df;border-top:1px solid #d6d9df;margin-top:22px}.lead-x .kick{margin-bottom:8px}
+.lead-x{padding:18px 0;border-bottom:1px solid #d6d9df;border-top:1px solid #d6d9df;margin-top:22px}
+.pmore{display:none}.asof{font-size:11px;font-weight:400;letter-spacing:.12em}   /* founder, Dec. 10, 2026 (exploration): the lead 2:1 to the sign-up box */   /* founder, Dec. 10, 2026 (exploration): the Perspective as a full-width band in the Wire */.persp-row{margin-top:26px}.persp-row .quote{margin:0;border:0;padding-top:4px}   /* founder, Dec. 10, 2026: lead first */.lead-x .kick{margin-bottom:8px}
 .lead-x.has-ph{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:center}.lead-x.has-ph>div{grid-column:span 2}
 .lead-x .lh{display:block;font:700 clamp(18px,2.2vw,22px)/1.3 'Courier Prime',monospace;color:#111214;text-decoration:none}.lead-x .lh:hover,.lead-x .lh:focus-visible{text-decoration:underline}
 .lead-x .lh.red,.wire a.red{color:#c8102e}.lsub{font-size:15px;color:#5a5e65;margin:10px 0 0}
@@ -139,11 +140,29 @@ footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}fo
 .wire-h{scroll-margin-top:12px}.m-only{display:none}.wire-all{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}   /* founder, Dec. 6, 2026: clicking The wire shows every story again */
 .wire li>a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:400;line-height:1.39}.wire li>a:not(.red){color:#222}.wire li>a b{font-weight:700}.wire li>a:hover,.wire li>a:focus-visible{text-decoration-thickness:2px}   /* founder, Dec. 6, 2026 (A2): Courier regular, the shouted words bold, 5% more leading, #222 */   /* founder, Dec. 9, 2026: Wire headlines underlined again (were hover-only from Dec. 6) */
 
+@media(min-width:701px){   /* founder, Dec. 10, 2026: desktop only; phones never see these */
+.cont{text-align:right;margin:6px 0 0;font:italic 400 15px 'Old Standard TT',Georgia,serif}
+.cont a{color:#5a5e65;text-decoration:none}
+.cont a:hover{text-decoration:underline}
+.filtered .cont{display:none}
+.wire{scroll-margin-top:12px}
+.persp-band{border-top:3px solid #111214;border-bottom:3px solid #111214;padding:16px 0 20px;margin:22px 0 4px}
+.persp-band h2{font:700 34px/1.15 'Old Standard TT',Georgia,serif;border:0;margin:8px 0 14px;padding:0;max-width:900px}
+.persp-band .lede{font:400 19px/1.55 'Old Standard TT',Georgia,serif;margin:0;column-count:2;column-gap:34px;column-rule:1px solid #d6d9df}
+.quote-band{border-top:3px solid #111214;border-bottom:3px solid #111214;padding:18px 0 20px;margin:22px 0 4px}
+.quote-band .quote{border:0;margin:0 auto;padding:0;max-width:880px;text-align:center;font-size:26px;line-height:1.45}.quote-band .qkick{margin-bottom:10px}.quote-band .quote small{margin-top:10px}
+.lead-row{grid-template-columns:2fr 1fr}
+.lead-row{margin-top:22px}.lead-row .lead-x{border:0;margin:0;padding:0}
+.lead-row .lead-x.has-ph{grid-template-columns:5fr 6fr;gap:22px;align-items:start}.lead-row .lead-x.has-ph>div{grid-column:auto}.lead-row .lph img{max-height:none;aspect-ratio:4/3}.lead-row .lh{font-size:clamp(20px,2.3vw,27px)}.lead-row .lsub{font-size:16px}
+}
+@media(max-width:700px){   /* founder, Dec. 10, 2026: phones only, as approved */
+.cont{display:none}.fp .persp h2{font:700 29px/1.15 'Old Standard TT',Georgia,serif;border:0;margin:6px 0 12px;padding:0}.fp .persp .lede{font:400 18px/1.5 'Old Standard TT',Georgia,serif;margin:0}
+}
 @media(min-width:701px){.week-svg text{font-size:11px}}/* founder, Dec. 6, 2026: each panel's source sits at the foot of its column */
 @media(max-width:700px){.wk-play{width:28px;height:28px;line-height:28px;font-size:11px;margin-top:-8px}.sm-mast .sub{justify-content:center;font-size:11px}.sm-mast .sub{flex-direction:column;align-items:center;gap:2px}.sm-mast .sub span:first-child{display:none}
 .hero{grid-template-columns:1fr;gap:8px;padding:6px 0}.hero .trend,.assess>div:first-child,.lead-x.has-ph>div{grid-column:auto}.gauge .dial-svg{width:220px;margin:0 auto}.q{font-size:19px}
 .num{font-size:80px}.lvn{font-size:20px}
-.week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.kick-r{display:block}.kick-dot{display:none}.assess .side{display:contents}.assess .sbox{order:-1}.assess .quote{order:1}.nf-sign{flex-direction:column;gap:8px}.nf-sign .bb-form{width:100%}.beats{display:block;margin-top:4px;letter-spacing:.1em}.bdash,#wire-n,.d-only{display:none}.m-only{display:inline}/* founder, Dec. 6, 2026: on phones the beats replace the story count under The wire; a shorter signup line */.wire li{font-size:16px}.lph img{max-height:180px}.wire{gap:0}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
+.week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.kick-r{display:block}.kick-dot{display:none}.fp{display:flex;flex-direction:column}.fp .assess,.fp .side,.fp .wire,.fp .wire ul,.fp .persp-band,.fp .quote-band{display:contents}.fp .cont{display:none}.fp .sbox{order:1;margin-top:12px}.fp .lead-x{order:2;border-top:1px solid #d6d9df;padding:16px 0;margin-top:18px}.fp .persp{order:3;border-top:2px solid #111214;padding-top:14px;margin-top:18px}.fp .persp:not(.open) .p2{display:none}.fp .persp:not(.open) .pmore{display:inline-block;margin-top:8px;font:12.5px 'Courier Prime',monospace;color:#5a5e65;background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.fp .wire-h{order:4}.fp .wire li{order:var(--o)}.fp .soa{order:22;margin:14px 0}.fp .quote{order:36;margin:6px 0 14px;border-top:1px solid #d6d9df;padding-top:14px}.fp .mid-sign{display:none}.nf-sign{flex-direction:column;gap:8px}.nf-sign .bb-form{width:100%}.beats{display:block;margin-top:4px;letter-spacing:.1em}.bdash,#wire-n,.d-only{display:none}.m-only{display:inline}/* founder, Dec. 6, 2026: on phones the beats replace the story count under The wire; a shorter signup line */.wire li{font-size:16px}.lph img{max-height:180px}.wire{gap:0}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
 .assess h2{font-size:29px}.assess .lede,.quote{font-size:18px}.stats{display:none}.tally .eq{margin-left:0}h2.rule{flex-direction:column;align-items:flex-start}
 .soa{padding:12px 0 10px}.soa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soa .pn{padding:8px 9px 10px}.soa .ro b{font-size:17px}.soa li:nth-child(n+4){display:none}.soa li.sk:nth-child(4),.soa li.sk:nth-child(5){display:grid}.soa .cr,.soa .ssrc,.r2 .sub{display:none}.sk{grid-template-columns:3.4em minmax(0,1fr) 3.9em;gap:6px}.mid-sign{flex-direction:column;gap:8px;align-items:stretch;text-align:center}.mid-sign .bb-form{width:100%}}.fl{max-width:620px;margin:0 auto;text-align:center;padding:18px 0 10px}.fl h2{font:700 40px/1.1 'Old Standard TT',Georgia,serif;border:0;margin:14px 0 12px;padding:0}
 .fl p{font:400 19px/1.5 'Old Standard TT',Georgia,serif;margin:0 0 12px}.fl p.fine{font:400 12.5px/1.6 'Courier Prime',monospace;color:#5a5e65}
