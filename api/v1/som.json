@@ -7,8 +7,8 @@
  "outOf": 100,
  "level": 4,
  "classification": "Feverish",
- "change_24h": 8,
- "updated_at": "2026-12-10T23:16:39Z",
+ "change_24h": 10,
+ "updated_at": "2026-12-11T00:13:29Z",
  "stale_after_minutes": 150,
  "methodology_version": 5,
  "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
@@ -720,6 +720,10 @@
   },
   {
    "t": "2026-12-10T23:16:39Z",
+   "score": 75
+  },
+  {
+   "t": "2026-12-11T00:13:29Z",
    "score": 75
   }
  ],
