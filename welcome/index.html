@@ -171,21 +171,25 @@ footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}fo
 .fl .bb-form{max-width:440px;margin:16px auto 6px}.fl .go{font:700 15px 'Courier Prime',monospace;margin-top:22px}
 @media(max-width:700px){.fl h2{font-size:32px}.fl p{font-size:17px}}</style><header class="sm-mast"><h1><a href="/" style="color:inherit;text-decoration:none">SKYNET-O-METER</a></h1></header><section class="fl"><h2>You&#x27;re in.</h2><p>Every morning at 07:00 ET: the reading, the reasons and the news. Three minutes, then get on with your day.</p><p class="fine">Add daily@skynetometer.com to your contacts so the reading never ends up in spam.</p><div class="now"><a href="/"><img src="/som.png" alt="Today's Skynet-O-Meter reading" width="1200" height="675"></a></div><p class="go"><a href="/">See today's reading →</a></p></section><footer class="nf"><div class="nf-m"><a data-goatcounter-click="som-foot-home" href="/">SKYNET-O-METER</a></div><div class="nf-t">The barometer of the AI revolution</div><nav><a data-goatcounter-click="som-foot-about" href="/about/">About</a> · <a data-goatcounter-click="som-foot-how" href="/how-it-works/">How it works</a> · <a data-goatcounter-click="som-foot-archive" href="/archive/">Archive</a> · <a data-goatcounter-click="som-foot-embed" href="/embed/">Embed</a> · <a data-goatcounter-click="som-foot-corrections" href="/corrections/">Corrections</a> · <a data-goatcounter-click="som-foot-privacy" href="/privacy/">Privacy</a></nav><nav>Follow <a data-goatcounter-click="som-foot-x" href="https://x.com/SkynetOMeter" rel="me noopener">X</a> · <a data-goatcounter-click="som-foot-bsky" href="https://bsky.app/profile/skynetometer.com" rel="me noopener">Bluesky</a> · <a data-goatcounter-click="som-foot-rss" href="/feed.xml">RSS</a> · Tips: <a href="mailto:editor@skynetometer.com">editor@skynetometer.com</a></nav><p class="nf-fine">An editorial index of the AI news, scored hourly by a published formula. Not a probability of harm.<br>© 2026 Wolfhound Solutions LLC</p></footer><script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
 const utm=['utm_source','utm_campaign','utm_content'].map(k=>c(q.get(k))),src=utm[0],ad=src?'.'+src+'.'+(utm[1]||'none'):'';
+const vt=(v=>/^[a-z]$/.test(v)?'v'+v.toUpperCase():'')(document.documentElement.dataset.v||'');
 const gc=(path,title,n)=>{try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path,title,event:true});else if((n|0)<20)setTimeout(()=>gc(path,title,(n|0)+1),250)}catch(_){}};
 const f0=document.querySelector('form.bb-form input[name^="fields["]'),site=f0&&/^meter-/.test(f0.value)?'meter':'som';
-if(src)gc(site+'-land-'+(location.pathname.replace(/^\/(meter\/)?|\/$/g,'').replace(/\//g,'-')||'home')+ad,'Landed from an ad');
+if(src||vt)gc(site+'-land-'+(location.pathname.replace(/^\/(meter\/)?|\/$/g,'').replace(/\//g,'-')||'home')+(vt?'-'+vt:'')+ad,src?'Landed from an ad':'Landed');
 const back='/thanks/'+(src?'?'+['utm_source','utm_campaign','utm_content'].map((k,n)=>utm[n]?k+'='+utm[n]:'').filter(Boolean).join('&'):'');
+let focused=false;
 document.querySelectorAll('form.bb-form').forEach(f=>{const i=f.querySelector('input[name^="fields["]');
 const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'m':'d',play=document.documentElement.dataset.played?'play':'';
-if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play].filter(Boolean).concat(src?utm.map(u=>u||'-'):[]).join(':')}return [dev,play]};tag();
+if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play,vt].filter(Boolean).concat(src?utm.map(u=>u||'-'):[]).join(':')}return [dev,play]};tag();
+const ev=(kind,title)=>{const [dev,play]=tag();gc(site+'-'+kind+'-'+(i&&i.dataset.base||'signup').replace(/^(som|meter)-/,'')+'-'+dev+(play?'-play':'')+(vt?'-'+vt:'')+ad,title)};
+const em=f.querySelector('input[type=email]');if(em)em.addEventListener('focus',()=>{if(!focused){focused=true;ev('focus','Email field used')}});
 f.addEventListener('submit',async e=>{
-e.preventDefault();const b=f.querySelector('button');b.disabled=true;const [dev,play]=tag();
+e.preventDefault();const b=f.querySelector('button');b.disabled=true;tag();ev('tap','Sign-up tapped');
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-gc((i&&i.dataset.base||f.dataset.where||'som-signup').replace(/^(som|meter)-/,'$1-signup-')+'-'+dev+(play?'-play':'')+ad,'Signed up');
-setTimeout(()=>location.href=back,350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}})})})();
+ev('signup','Signed up');
+setTimeout(()=>location.href=back,350)}catch(_){ev('fail','Sign-up failed');b.disabled=false;setTimeout(()=>HTMLFormElement.prototype.submit.call(f),300)}})})})();
 if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
 const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 
