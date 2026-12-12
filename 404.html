@@ -170,14 +170,19 @@ footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}fo
 .fl .now{margin:26px auto 0;max-width:520px}.fl .now img{display:block;width:100%;height:auto;border:1px solid #d6d9df}
 .fl .bb-form{max-width:440px;margin:16px auto 6px}.fl .go{font:700 15px 'Courier Prime',monospace;margin-top:22px}
 @media(max-width:700px){.fl h2{font-size:32px}.fl p{font-size:17px}}</style><header class="sm-mast"><h1><a href="/" style="color:inherit;text-decoration:none">SKYNET-O-METER</a></h1></header><section class="fl"><h2>404. Nothing here.</h2><p>The machines looked everywhere. This page doesn't exist, or never did. The reading, on the other hand, is exactly where we left it.</p><div class="now"><a href="/"><img src="/som.png" alt="Today's Skynet-O-Meter reading" width="1200" height="675"></a></div><p class="go"><a href="/">See today's reading →</a> · <a href="/how-it-works/">How it works</a></p></section><footer class="nf"><div class="nf-m"><a data-goatcounter-click="som-foot-home" href="/">SKYNET-O-METER</a></div><div class="nf-t">The barometer of the AI revolution</div><nav><a data-goatcounter-click="som-foot-about" href="/about/">About</a> · <a data-goatcounter-click="som-foot-how" href="/how-it-works/">How it works</a> · <a data-goatcounter-click="som-foot-archive" href="/archive/">Archive</a> · <a data-goatcounter-click="som-foot-embed" href="/embed/">Embed</a> · <a data-goatcounter-click="som-foot-corrections" href="/corrections/">Corrections</a> · <a data-goatcounter-click="som-foot-privacy" href="/privacy/">Privacy</a></nav><nav>Follow <a data-goatcounter-click="som-foot-x" href="https://x.com/SkynetOMeter" rel="me noopener">X</a> · <a data-goatcounter-click="som-foot-bsky" href="https://bsky.app/profile/skynetometer.com" rel="me noopener">Bluesky</a> · <a data-goatcounter-click="som-foot-rss" href="/feed.xml">RSS</a> · Tips: <a href="mailto:editor@skynetometer.com">editor@skynetometer.com</a></nav><p class="nf-fine">An editorial index of the AI news, scored hourly by a published formula. Not a probability of harm.<br>© 2026 Wolfhound Solutions LLC</p></footer><script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
-const src=c(q.get('utm_source'));if(src)document.querySelectorAll('form.bb-form input[name^="fields["]').forEach(i=>{i.value=[i.value,src,c(q.get('utm_content'))].filter(Boolean).join(':')})})();
-document.querySelectorAll('form.bb-form').forEach(f=>f.addEventListener('submit',async e=>{
-e.preventDefault();const b=f.querySelector('button');b.disabled=true;
+const utm=['utm_source','utm_campaign','utm_content'].map(k=>c(q.get(k))),src=utm[0];
+const back='/thanks/'+(src?'?'+['utm_source','utm_campaign','utm_content'].map((k,n)=>utm[n]?k+'='+utm[n]:'').filter(Boolean).join('&'):'');
+document.querySelectorAll('form.bb-form').forEach(f=>{const i=f.querySelector('input[name^="fields["]');
+const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'m':'d',play=document.documentElement.dataset.played?'play':'';
+if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play].concat(src?utm:[]).filter(Boolean).join(':')}return [dev,play]};tag();
+f.addEventListener('submit',async e=>{
+e.preventDefault();const b=f.querySelector('button');b.disabled=true;const [dev,play]=tag();
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-setTimeout(()=>location.href='/thanks/'+(m=>m?'?utm_source='+m[1]:'')(location.search.match(/[?&]utm_source=([a-z0-9_-]{1,40})/i)),350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}));
+try{const box=(i&&i.dataset.base||f.dataset.where||'signup').replace(/^(som|meter)-/,'$1-signup-');window.goatcounter&&goatcounter.count&&goatcounter.count({path:[box,dev,play,src].filter(Boolean).join('-'),title:'Signed up',event:true})}catch(_){}
+setTimeout(()=>location.href=back,350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}})})})();
 if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
 const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 

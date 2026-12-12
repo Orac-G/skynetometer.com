@@ -210,14 +210,19 @@ document.querySelectorAll('.demo iframe,.wpv iframe,.mock iframe').forEach(f=>f.
 document.querySelectorAll('.ins pre,.wpv pre,.feat pre').forEach(p=>p.textContent=p.textContent.replace(/theme=\w+/,'theme='+t))}));
 document.querySelectorAll('.cbtn').forEach(b=>b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.for).textContent;
 try{await navigator.clipboard.writeText(t);b.textContent='Copied \u2713'}catch(e){b.textContent='Select the code and copy it'}setTimeout(()=>b.textContent=b.dataset.label,1800)}))})();</script><script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
-const src=c(q.get('utm_source'));if(src)document.querySelectorAll('form.bb-form input[name^="fields["]').forEach(i=>{i.value=[i.value,src,c(q.get('utm_content'))].filter(Boolean).join(':')})})();
-document.querySelectorAll('form.bb-form').forEach(f=>f.addEventListener('submit',async e=>{
-e.preventDefault();const b=f.querySelector('button');b.disabled=true;
+const utm=['utm_source','utm_campaign','utm_content'].map(k=>c(q.get(k))),src=utm[0];
+const back='/thanks/'+(src?'?'+['utm_source','utm_campaign','utm_content'].map((k,n)=>utm[n]?k+'='+utm[n]:'').filter(Boolean).join('&'):'');
+document.querySelectorAll('form.bb-form').forEach(f=>{const i=f.querySelector('input[name^="fields["]');
+const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'m':'d',play=document.documentElement.dataset.played?'play':'';
+if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play].concat(src?utm:[]).filter(Boolean).join(':')}return [dev,play]};tag();
+f.addEventListener('submit',async e=>{
+e.preventDefault();const b=f.querySelector('button');b.disabled=true;const [dev,play]=tag();
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-setTimeout(()=>location.href='/thanks/'+(m=>m?'?utm_source='+m[1]:'')(location.search.match(/[?&]utm_source=([a-z0-9_-]{1,40})/i)),350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}));
+try{const box=(i&&i.dataset.base||f.dataset.where||'signup').replace(/^(som|meter)-/,'$1-signup-');window.goatcounter&&goatcounter.count&&goatcounter.count({path:[box,dev,play,src].filter(Boolean).join('-'),title:'Signed up',event:true})}catch(_){}
+setTimeout(()=>location.href=back,350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}})})})();
 if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
 const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 
