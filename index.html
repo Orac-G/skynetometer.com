@@ -296,7 +296,7 @@ document.querySelectorAll('.wk').forEach(w=>{const btn=w.querySelector('.wk-play
  // the sign-up box, bottom-right corner, beside (never over) the play button
  const box=w.querySelector('.wk-sign');
  const placeB=()=>{const c=corners();if(!c||!box)return;const pb=btn.getBoundingClientRect();box.style.width=Math.max(200,Math.min(250,c.R-pb.right-16))+'px';box.style.right=(c.W.right-c.R+8)+'px';box.style.bottom=(c.W.bottom-c.B+8)+'px'};
- const showB=()=>{if(!box)return;placeB();box.hidden=false;requestAnimationFrame(()=>box.classList.add('on'));const i=box.querySelector('input[type=email]');if(i)try{i.focus({preventScroll:true})}catch(_){}}   // the cursor blinks in the field, ready to type,hideB=()=>{if(!box||box.hidden)return;box.classList.remove('on');setTimeout(()=>{box.hidden=true},250)};
+ const showB=()=>{if(!box)return;placeB();box.hidden=false;requestAnimationFrame(()=>box.classList.add('on'));const i=box.querySelector('input[type=email]');if(i)try{i.focus({preventScroll:true})}catch(_){}},hideB=()=>{if(!box||box.hidden)return;box.classList.remove('on');setTimeout(()=>{box.hidden=true},250)};
  requestAnimationFrame(placeM);addEventListener('resize',()=>{placeM();if(box&&!box.hidden)placeB()});
  // Telly, one sprite pixel = one screen pixel
  const Wd=+w.dataset.w||560,g=document.createElementNS(NS,'g');g.setAttribute('opacity','0');g.setAttribute('aria-hidden','true');g.style.pointerEvents='none';g.setAttribute('shape-rendering','crispEdges');svg.appendChild(g);
