@@ -252,8 +252,9 @@ btns.forEach(b=>b.addEventListener('click',()=>{if(busy){finish(0);return}btn=b;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 cw=w;busy=true;w.classList.add('playing');if(MUSIC){try{au=au||new Audio(MUSIC);au.currentTime=0;au.volume=1;const q=au.play();if(q)q.catch(()=>{})}catch(_){}}btn.textContent='■';btn.setAttribute('aria-pressed','true');nd.style.transition='transform .06s linear';const t0=performance.now(),D=(P.length-1)/24*1000;
 const step=()=>{if(!busy)return;const f=Math.min(1,(performance.now()-t0)/D),p=P[Math.round(f*(P.length-1))];set(p);mark(w,p);if(f<1)raf=setTimeout(step,30);else finish(1200)};step()}));
-document.querySelectorAll('.wk svg').forEach(x=>x.addEventListener('pointerdown',()=>{if(busy)halt()}))})();</script><script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
+document.querySelectorAll('.wk svg').forEach(x=>x.addEventListener('pointerdown',()=>{if(busy)halt()}))})();</script><script>(function(){const X_CLICK='';const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
 const utm=['utm_source','utm_campaign','utm_content'].map(k=>c(q.get(k))),src=utm[0],ad=src?'.'+src+'.'+(utm[1]||'none'):'';
+const tw=X_CLICK&&(q.get('twclid')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,120);
 const vt=(v=>/^[a-z]$/.test(v)?'v'+v.toUpperCase():'')(document.documentElement.dataset.v||'');
 const gc=(path,title,n)=>{try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path,title,event:true});else if((n|0)<20)setTimeout(()=>gc(path,title,(n|0)+1),250)}catch(_){}};
 const f0=document.querySelector('form.bb-form input[name^="fields["]'),site=f0&&/^meter-/.test(f0.value)?'meter':'som';
@@ -261,10 +262,11 @@ if(src||vt)gc(site+'-land-'+(location.pathname.replace(/^\/(meter\/)?|\/$/g,'').
 const back='/thanks/'+(src?'?'+['utm_source','utm_campaign','utm_content'].map((k,n)=>utm[n]?k+'='+utm[n]:'').filter(Boolean).join('&'):'');
 let focused=false;
 document.querySelectorAll('form.bb-form').forEach(f=>{const i=f.querySelector('input[name^="fields["]');
+if(tw&&!f.querySelector('input[name="fields['+X_CLICK+']"]')){const h=document.createElement('input');h.type='hidden';h.name='fields['+X_CLICK+']';h.value=tw;f.appendChild(h)}
 const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'m':'d',play=document.documentElement.dataset.played?'play':'';
 if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play,vt].filter(Boolean).concat(src?utm.map(u=>u||'-'):[]).join(':')}return [dev,play]};tag();
 const ev=(kind,title)=>{const [dev,play]=tag();gc(site+'-'+kind+'-'+(i&&i.dataset.base||'signup').replace(/^(som|meter)-/,'')+'-'+dev+(play?'-play':'')+(vt?'-'+vt:'')+ad,title)};
-const em=f.querySelector('input[type=email]');if(em)em.addEventListener('focus',()=>{if(!focused){focused=true;ev('focus','Email field used')}});
+const em=f.querySelector('input[type=email]');if(em)em.addEventListener('input',()=>{if(!focused){focused=true;ev('focus','Email field used')}});
 f.addEventListener('submit',async e=>{
 e.preventDefault();const b=f.querySelector('button');b.disabled=true;tag();ev('tap','Sign-up tapped');
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
