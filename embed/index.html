@@ -212,7 +212,7 @@ document.querySelectorAll('.cbtn').forEach(b=>b.addEventListener('click',async()
 try{await navigator.clipboard.writeText(t);b.textContent='Copied \u2713'}catch(e){b.textContent='Select the code and copy it'}setTimeout(()=>b.textContent=b.dataset.label,1800)}))})();</script><script>(function(){const X_CLICK='x_click';const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
 const utm=['utm_source','utm_campaign','utm_content'].map(k=>c(q.get(k))),src=utm[0],ad=src?'.'+src+'.'+(utm[1]||'none'):'';
 const tw=X_CLICK&&(q.get('twclid')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,120);
-const vt=(v=>/^[a-z]$/.test(v)?'v'+v.toUpperCase():'')(document.documentElement.dataset.v||'');
+const vt=(v=>/^[a-z]{1,4}$/.test(v)?'v'+v.toUpperCase():'')(document.documentElement.dataset.v||'');
 const gc=(path,title,n)=>{try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path,title,event:true});else if((n|0)<20)setTimeout(()=>gc(path,title,(n|0)+1),250)}catch(_){}};
 const f0=document.querySelector('form.bb-form input[name^="fields["]'),site=f0&&/^meter-/.test(f0.value)?'meter':'som';
 if(src||vt)gc(site+'-land-'+(location.pathname.replace(/^\/(meter\/)?|\/$/g,'').replace(/\//g,'-')||'home')+(vt?'-'+vt:'')+ad,src?'Landed from an ad':'Landed');
