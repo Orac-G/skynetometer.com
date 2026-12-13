@@ -194,18 +194,18 @@ const back='/thanks/'+(src?'?'+['utm_source','utm_campaign','utm_content'].map((
 let focused=false;
 document.querySelectorAll('form.bb-form').forEach(f=>{const i=f.querySelector('input[name^="fields["]');
 if(tw&&!f.querySelector('input[name="fields['+X_CLICK+']"]')){const h=document.createElement('input');h.type='hidden';h.name='fields['+X_CLICK+']';h.value=tw;f.appendChild(h)}
-const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'m':'d',play=document.documentElement.dataset.played?'play':'';
-if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play,vt].filter(Boolean).concat(src?utm.map(u=>u||'-'):[]).join(':')}return [dev,play]};tag();
-const ev=(kind,title)=>{const [dev,play]=tag();gc(site+'-'+kind+'-'+(i&&i.dataset.base||'signup').replace(/^(som|meter)-/,'')+'-'+dev+(play?'-play':'')+(vt?'-'+vt:'')+ad,title)};
-const em=f.querySelector('input[type=email]');if(em)em.addEventListener('input',()=>{if(!focused){focused=true;ev('focus','Email field used')}});
+const tag=()=>{const dev=matchMedia('(max-width:700px)').matches?'phone':'desktop',play=document.documentElement.dataset.played?'played':'';
+if(i){i.dataset.base=i.dataset.base||i.value;i.value=[i.dataset.base,dev,play,vt&&'version '+vt.slice(1),src&&'from '+src,src&&utm[1]&&'campaign '+utm[1],src&&utm[2]&&'ad '+utm[2]].filter(Boolean).join(' · ')}return [dev,play]};tag();
+const ev=(kind,title)=>{const [dev,play]=tag();gc(site+'-'+kind+'-'+(i&&i.dataset.base||'signup').replace(/^(som|meter)-/,'')+'-'+dev+(play?'-'+play:'')+(vt?'-'+vt:'')+ad,title)};
+const em=f.querySelector('input[type=email]');if(em)em.addEventListener('input',()=>{if(!focused){focused=true;ev('typed','Typed in the email field')}});
 f.addEventListener('submit',async e=>{
-e.preventDefault();const b=f.querySelector('button');b.disabled=true;tag();ev('tap','Sign-up tapped');
+e.preventDefault();const b=f.querySelector('button');b.disabled=true;tag();ev('submitted','Pressed sign up');
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-ev('signup','Signed up');
-setTimeout(()=>location.href=back,350)}catch(_){ev('fail','Sign-up failed');b.disabled=false;setTimeout(()=>HTMLFormElement.prototype.submit.call(f),300)}})})})();
+ev('subscribed','Subscribed (Kit accepted)');
+setTimeout(()=>location.href=back,350)}catch(_){ev('failed','Sign-up failed (Kit refused; plain form post follows)');b.disabled=false;setTimeout(()=>HTMLFormElement.prototype.submit.call(f),300)}})})})();
 if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
 const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 
