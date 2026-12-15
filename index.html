@@ -67,7 +67,7 @@ footer .signature{font-family:'Old Standard TT',Georgia,serif;font-size:15px;col
 .trend .meta{text-align:center;margin-top:6px}
 .live{font:700 11px 'Courier Prime',monospace;letter-spacing:.12em;color:#c8102e;margin:2px 0 -2px}.live i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#c8102e;margin-right:6px;vertical-align:1px;animation:lv 2s ease-in-out infinite}
 @keyframes lv{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.live i{animation:none}}
-.wk-play{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;border:0;background:#111214;color:#fff;font:700 13px/34px 'Courier Prime',monospace;padding:0 0 0 2px;cursor:pointer;opacity:.82;box-shadow:0 1px 4px rgba(0,0,0,.25)}.wk-play:hover,.wk-play:focus-visible{opacity:1}.wk.playing .wk-tip{display:none!important}.wk-play[aria-pressed=true]{padding:0}/* founder, Dec. 6, 2026: play the week from a button on the chart, one second a day */
+.wk-play{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:0;background:#111214;color:#fff;font:700 17px/44px 'Courier Prime',monospace;padding:0 0 0 2px;cursor:pointer;opacity:.82;box-shadow:0 1px 4px rgba(0,0,0,.25)}.wk-play:hover,.wk-play:focus-visible{opacity:1}.wk.playing .wk-tip{display:none!important}.wk-play[aria-pressed=true]{padding:0}/* founder, Dec. 6, 2026: play the week from a button on the chart, one second a day; 30% bigger on desktop and phones, Dec. 15, 2026 (34 to 44 px, 28 to 36 px) */
 .shr-btn{font-weight:700;border:1px solid #111214;padding:1px 7px;text-decoration:none;color:#111214!important;white-space:nowrap}
 .qkick{display:block;font:700 15px 'Courier Prime',monospace;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#111214;margin-bottom:6px}
 .shr{position:relative}.shr-menu{position:absolute;left:50%;transform:translateX(-50%);top:1.6em;background:#fff;border:1px solid #d6d9df;box-shadow:0 2px 8px rgba(0,0,0,.08);padding:6px 4px;z-index:5;display:flex;gap:2px;white-space:nowrap}.shr-menu[hidden]{display:none}.shr-menu a{padding:2px 8px;color:#111214}.wk-left{display:none}
@@ -178,7 +178,7 @@ footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}fo
 .cont{display:none}.fp .persp h2{font:700 29px/1.15 'Old Standard TT',Georgia,serif;border:0;margin:6px 0 12px;padding:0}.fp .persp .lede{font:400 18px/1.5 'Old Standard TT',Georgia,serif;margin:0}
 }
 @media(min-width:701px){.week-svg text{font-size:11px}}/* founder, Dec. 6, 2026: each panel's source sits at the foot of its column */
-@media(max-width:700px){.wk-play{width:28px;height:28px;line-height:28px;font-size:11px;margin-top:-8px}.sm-mast .sub{justify-content:center;font-size:11px}.sm-mast .sub{flex-direction:column;align-items:center;gap:2px}.sm-mast .sub span:first-child{display:none}
+@media(max-width:700px){.wk-play{width:36px;height:36px;line-height:36px;font-size:14px;margin-top:-8px}.sm-mast .sub{justify-content:center;font-size:11px}.sm-mast .sub{flex-direction:column;align-items:center;gap:2px}.sm-mast .sub span:first-child{display:none}
 .hero{grid-template-columns:1fr;gap:8px;padding:6px 0}.hero .trend,.assess>div:first-child,.lead-x.has-ph>div{grid-column:auto}.gauge .dial-svg{width:220px;margin:0 auto}.q{font-size:19px}
 .num{font-size:80px}.lvn{font-size:20px}
 .week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.kick-r{display:block}.kick-dot{display:none}.fp{display:flex;flex-direction:column}.fp .assess,.fp .side,.fp .wire,.fp .wire ul,.fp .persp-band,.fp .quote-band{display:contents}.fp .cont{display:none}.fp .sbox{order:1;margin-top:12px}.fp .lead-x{order:2;border-top:1px solid #d6d9df;padding:16px 0;margin-top:18px}.fp .persp{order:3;border-top:2px solid #111214;padding-top:14px;margin-top:18px}.fp .persp:not(.open) .p2{display:none}.fp .persp:not(.open) .pmore{display:inline-block;margin-top:8px;font:12.5px 'Courier Prime',monospace;color:#5a5e65;background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.fp .wire-h{order:4}.fp .wire li{order:var(--o)}.fp .soa{order:22;margin:14px 0}.fp .quote{order:36;margin:6px 0 14px;border-top:1px solid #d6d9df;padding-top:14px}.fp .mid-sign{display:none}.nf-sign{flex-direction:column;gap:8px}.nf-sign .bb-form{width:100%}.beats{display:block;margin-top:4px;letter-spacing:.1em}.bdash,#wire-n,.d-only{display:none}.m-only{display:inline}/* founder, Dec. 6, 2026: on phones the beats replace the story count under The wire; a shorter signup line */.wire li{font-size:16px}.lph img{max-height:180px}.wire{gap:0}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
@@ -297,12 +297,26 @@ const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHe
 
 </main><script>document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-goatcounter-click]');if(g&&!g.hasAttribute('data-goatcounter-title')){const t=g.textContent.replace(/\s+/g,' ').trim();if(t)g.setAttribute('data-goatcounter-title',t.slice(0,200))}const a=e.target.closest&&e.target.closest('a[href]');if(a&&!a.target&&/^https?:$/.test(a.protocol)&&a.host!==location.host&&matchMedia('(min-width:701px)').matches){a.target='_blank';a.relList.add('noopener')}},true)</script><script>(()=>{
 const TELLY=[["................","..#..........#..","...#........#...","....#......#....",".##############.",".#LLLLLLLLLLLL#.",".#LLKKLLLLKKLL#.",".#LLKKLLLLKKLL#.",".#LLLLLLLLLLLL#.",".#LLLKKKKKKLLL#.",".#LLLLLLLLLLLL#.",".##############.","......####......","....########....","....##....##....","...##......##..."],["................","..#..........#..","...#........#...","....#......#....",".##############.",".#LLLLLLLLLLLL#.",".#LLKKLLLLKKLL#.",".#LLKKLLLLKKLL#.",".#LLLLLLLLLLLL#.",".#LLLKKKKKKLLL#.",".#LLLLLLLLLLLL#.",".##############.","......####......","....########....",".....##..##.....",".....##..##....."]],NS='http://www.w3.org/2000/svg',RUN=7,HOLD=1.2,K='#111214';
-let mute=false,mix=null,ctx=null;
+let mute=false,mix=null,ctx=null,END=0;
+// the end-of-run blip (founder, Dec. 15, 2026): our own 1-bit, beeper-style sound, up a staircase and down it, on the tune's
+// own clock and volume; it starts as the music ends and Telly's last jump begins (both at RUN), and lasts the jump (.45 s)
+function blip(){if(!ctx||!mix)return;const c=ctx,s=Math.max(c.currentTime+.005,END);
+ // three square voices and noise, like the tune's sound chip: A the staircase up and down, B the same line an octave
+ // below, a step behind; C a fast arpeggio on each falling note; a noise thump as Telly lands
+ const up=[72,76,79,83,86],dn=[85,82,79,76,73,70,67,64,61,58,55,52],line=[...up.map(n=>[n,.035]),...dn.map(n=>[n,.023])];
+ const voice=(v,type)=>{const o=c.createOscillator(),g=c.createGain();o.type=type||'square';g.gain.setValueAtTime(v,s);g.gain.setValueAtTime(v,s+.43);
+  g.gain.linearRampToValueAtTime(0,s+.45);o.connect(g);g.connect(mix);o.start(s);o.stop(s+.47);return o.frequency};
+ const A=voice(.55),B=voice(.4),C=voice(.25);let t=s;
+ line.forEach(([n,d],i)=>{A.setValueAtTime(hz(n),t);B.setValueAtTime(hz((line[Math.max(0,i-1)][0])-12),t);
+  [0,3,7].forEach((k,j)=>C.setValueAtTime(hz(n+k-12),t+j*d/3));t+=d});
+ const len=Math.floor(c.sampleRate*.06),b=c.createBuffer(1,len,c.sampleRate),dd=b.getChannelData(0);for(let i=0;i<len;i++)dd[i]=(Math.random()*2-1)*(1-i/len);
+ const ns=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain();ns.buffer=b;f.type='lowpass';f.frequency.value=1200;g.gain.value=.7;
+ ns.connect(f);f.connect(g);g.connect(mix);ns.start(s+.39)}
 // the tune: three square-wave voices and noise; Grieg (public domain), our own arrangement; 32 eighths = 7 s
 const hz=n=>440*Math.pow(2,(n-69)/12),E8=7/32;
 function stopTune(){if(ctx){const c=ctx;ctx=null;mix=null;try{c.close()}catch(_){}}}
 function playTune(){stopTune();if(document.documentElement.dataset.music)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
- const c=ctx=new AC(),T=c.currentTime+.1;/* the tune starts 100 ms after the tap (founder, Dec. 15, 2026; was 50 ms, enough to stop the first note clicking) */mix=c.createGain();mix.gain.value=mute?0:.11;mix.connect(c.destination);
+ const c=ctx=new AC(),T=c.currentTime+.1;END=T+RUN-.1;/* the tune starts 100 ms after the tap (founder, Dec. 15, 2026; was 50 ms, enough to stop the first note clicking) */mix=c.createGain();mix.gain.value=mute?0:.11;mix.connect(c.destination);
  const chan=v=>{const g=c.createGain();g.gain.value=v;g.connect(mix);return g},A=chan(1),B=chan(.8),C=chan(.45),N=chan(.6);
  const tone=(ch,n,s,len)=>{const o=c.createOscillator(),g=c.createGain();o.type='square';o.frequency.value=hz(n);g.gain.setValueAtTime(1,s);g.gain.setValueAtTime(1,s+Math.max(.01,len*.8));g.gain.linearRampToValueAtTime(0,s+len);o.connect(g);g.connect(ch);o.start(s);o.stop(s+len+.02)};
  const mel=[[69,1],[71,1],[72,1],[74,1],[76,1],[72,1],[76,2],[75,1],[71,1],[75,2],[74,1],[70,1],[74,2],
@@ -348,7 +362,7 @@ document.querySelectorAll('.wk').forEach(w=>{const btn=w.querySelector('.wk-play
   if(btn.getAttribute('aria-pressed')==='true'){build();t0=now;until=0;hideB();playTune();if(!raf)raf=requestAnimationFrame(tick);return}
   const full=(now-t0)/1000>=RUN-.15;
   if(!full){stopTune();until=0;hideD();return}
-  document.documentElement.dataset.played='1';try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'som-play-full',title:'Played the whole week',event:true})}catch(_){}
+  blip();document.documentElement.dataset.played='1';try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'som-play-full',title:'Played the whole week',event:true})}catch(_){}
   until=now+HOLD*1000;setTimeout(()=>{if(btn.getAttribute('aria-pressed')!=='true')hideD()},HOLD*1000+60);
   setTimeout(()=>{if(btn.getAttribute('aria-pressed')==='true')return;const sb=document.querySelector('.sbox');
    if(matchMedia('(max-width:700px)').matches){if(sb){sb.scrollIntoView({behavior:'smooth',block:'center'});sb.classList.add('flash');setTimeout(()=>sb.style.outlineColor='transparent',900);setTimeout(()=>{sb.classList.remove('flash');sb.style.outlineColor=''},2200)}}
