@@ -302,7 +302,7 @@ let mute=false,mix=null,ctx=null;
 const hz=n=>440*Math.pow(2,(n-69)/12),E8=7/32;
 function stopTune(){if(ctx){const c=ctx;ctx=null;mix=null;try{c.close()}catch(_){}}}
 function playTune(){stopTune();if(document.documentElement.dataset.music)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
- const c=ctx=new AC(),T=c.currentTime+.07;/* 50 ms so the first note doesn't click, plus a 20 ms pause before the tune (founder, Dec. 15, 2026) */mix=c.createGain();mix.gain.value=mute?0:.11;mix.connect(c.destination);
+ const c=ctx=new AC(),T=c.currentTime+.1;/* the tune starts 100 ms after the tap (founder, Dec. 15, 2026; was 50 ms, enough to stop the first note clicking) */mix=c.createGain();mix.gain.value=mute?0:.11;mix.connect(c.destination);
  const chan=v=>{const g=c.createGain();g.gain.value=v;g.connect(mix);return g},A=chan(1),B=chan(.8),C=chan(.45),N=chan(.6);
  const tone=(ch,n,s,len)=>{const o=c.createOscillator(),g=c.createGain();o.type='square';o.frequency.value=hz(n);g.gain.setValueAtTime(1,s);g.gain.setValueAtTime(1,s+Math.max(.01,len*.8));g.gain.linearRampToValueAtTime(0,s+len);o.connect(g);g.connect(ch);o.start(s);o.stop(s+len+.02)};
  const mel=[[69,1],[71,1],[72,1],[74,1],[76,1],[72,1],[76,2],[75,1],[71,1],[75,2],[74,1],[70,1],[74,2],
