@@ -398,6 +398,6 @@ document.querySelectorAll('.wk').forEach(w=>{const btn=w.querySelector('.wk-play
   until=now+HOLD*1000;setTimeout(()=>{if(btn.getAttribute('aria-pressed')!=='true')hideD()},HOLD*1000+60);
   setTimeout(()=>{if(btn.getAttribute('aria-pressed')==='true')return;const sb=document.querySelector('.sbox');
    if(matchMedia('(max-width:700px)').matches){if(sb){sb.scrollIntoView({behavior:'smooth',block:'center'});sb.classList.add('flash');setTimeout(()=>sb.style.outlineColor='transparent',900);setTimeout(()=>{sb.classList.remove('flash');sb.style.outlineColor=''},2200)}}
-   else showB()},250)}).observe(btn,{attributes:true,attributeFilter:['aria-pressed']});
+   else showB()},700)}).observe(btn,{attributes:true,attributeFilter:['aria-pressed']});
 });})();</script></body>
 </html>
