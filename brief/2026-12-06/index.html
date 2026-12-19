@@ -108,25 +108,27 @@ footer.nf{display:block;margin-top:34px;border-top:6px double #111214;padding:18
 .nf-sign .bb-form input[type=email]{flex:1 1 auto;min-width:0;padding:8px}.nf-sign .bb-form button{padding:9px 14px;font-size:15px}
 footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}footer.nf a{color:#111214}.nf-fine{margin:10px 0 0;line-height:1.7}
 
-.soa{border-top:3px solid #111214;border-bottom:3px solid #111214;padding:14px 0 16px;margin:26px 0 0}   /* founder, Dec. 6, 2026: The State of AI from The Bot Report, below the lead; strong rules above and below, not the double box */
-.soa>h2{margin:0 0 14px;text-align:center;font:700 17px 'Courier Prime',monospace;letter-spacing:.22em;text-transform:uppercase;border:0;padding:0}
-.soa-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.soa .pn{display:flex;flex-direction:column;gap:8px;min-width:0;border-top:4px solid var(--c);background:var(--w);padding:10px 12px 12px}
-.soa h3{margin:0;font:700 11px 'Courier Prime',monospace;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.soa h3 span{color:#5a5e65;font-weight:400;letter-spacing:.06em}
-.soa ol,.soa ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
-.soa li{font-size:12.5px;line-height:1.3;min-width:0;margin:0}.soa a{color:#111214}
-.soa .ro{padding:2px 0 8px;border-bottom:1px solid var(--l)}.soa .ro b{display:block;font:700 22px/1.1 'Courier Prime',monospace;color:var(--c)}
-.soa .ro b.ink{color:#111214}.soa .ro b small{font-size:12.5px;font-weight:400;color:#5a5e65}.soa .ro span{display:block;font-size:12.5px;line-height:1.35;color:#5a5e65;margin-top:3px}
-.r2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;align-items:baseline}
+.soa{--ink:#f1eee6;--mu:#b4b8c0;--rule:#3a3d44;--track:#2a2d33;--up:#4fd08a;--dn:#ff6b6b;background:#111214;color:var(--ink);padding:16px 18px;margin:26px 0 0}   /* founder, Dec. 18, 2026: a near-black instrument panel in the meter's colours; green and red mean up and down only (was white panels in beat colours, Dec. 6-7) */
+.soa>h2{margin:0 0 14px;text-align:center;font:700 17px 'Courier Prime',monospace;letter-spacing:.22em;text-transform:uppercase;border:0;padding:0;color:var(--ink)}
+.soa-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.soa .pn{display:flex;flex-direction:column;gap:8px;min-width:0;border-top:4px solid var(--c);border-left:1px solid var(--rule);padding:10px 14px 4px}.soa .pn:first-child{border-left:0;padding-left:0}.soa .pn:last-child{padding-right:0}
+.soa h3{margin:0;font:700 11px 'Courier Prime',monospace;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--ink)}
+.soa h3 span{color:var(--mu);font-weight:400;letter-spacing:.06em}
+.soa ol,.soa ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.soa li{font-size:12.5px;line-height:1.3;min-width:0;margin:0}.soa a{color:var(--ink)}
+.soa .up{color:var(--up)}.soa .dn{color:var(--dn)}.soa .fl{color:var(--mu)}
+.soa .ro{padding:2px 0 9px;border-bottom:1px solid var(--rule)}.soa .ro b{display:block;font:700 24px/1.1 'Courier Prime',monospace;color:var(--c)}
+.soa .ro b small{font-size:12.5px;font-weight:400;color:var(--mu)}.soa .ro>span{display:block;font-size:12.5px;line-height:1.35;color:var(--mu);margin-top:3px}
+.r2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:baseline}
 .r2 .n{font-weight:700;min-width:0;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
 .r2 a.n{text-decoration:none}.r2 a.n:hover,.r2 a.n:focus-visible{text-decoration:underline}.r2 .v{font-weight:700;white-space:nowrap}
-.r2 .bar{grid-column:1/-1;height:5px;background:var(--t)}.r2 .bar i{display:block;height:100%;background:var(--c)}
-.r2 .sub{grid-column:1/-1;font-size:11px;color:#5a5e65;margin-top:-2px}
-.sk{display:grid;grid-template-columns:4.4em minmax(0,1fr) 4.6em;gap:8px;align-items:center}.sk .n{font-weight:700}.sk svg{width:100%;height:16px;display:block}
-.sk .v{font-weight:700;text-align:right;white-space:nowrap}.sk .px{color:#5a5e65}
-.soa .cr{margin-top:4px;padding-top:8px;border-top:1px dotted var(--l);display:flex;flex-direction:column;gap:6px}
-.soa .ssrc{font-size:11px;color:#5a5e65;margin-top:auto}.soa .ssrc a{color:#5a5e65}
+.r2 .mk{grid-column:1/-1;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.r2 .bar{grid-column:1/-1;height:5px;background:var(--track)}.r2 .bar i{display:block;height:100%;background:var(--c)}
+.r2 .sub{grid-column:1/-1;font-size:11px;color:var(--mu)}
+.sk{display:grid;grid-template-columns:3.7em 4.9em minmax(24px,1fr) 5em;gap:8px;align-items:center}.sk .n{font-weight:700}.sk svg{width:100%;height:16px;display:block}
+.sk .px{text-align:right;font-variant-numeric:tabular-nums}.sk .v{font-weight:700;text-align:right;white-space:nowrap}
+.soa .cr{margin-top:2px;padding-top:8px;border-top:1px dotted var(--rule);display:flex;flex-direction:column;gap:7px}
+.soa .ssrc{font-size:11px;color:var(--mu);margin-top:auto;padding-top:6px}.soa .ssrc a{color:var(--mu)}
 /* founder, Dec. 7, 2026: The State of AI as an instrument panel (version A): beat colours by panel, readouts, bars, sparklines */
 
 .mid-sign{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #d6d9df;font-size:12.5px;color:#5a5e65}   /* founder, Dec. 6, 2026: a second, understated signup under The State of AI */
@@ -173,7 +175,7 @@ footer.nf nav{margin:0 0 4px;line-height:2}footer.nf nav a{white-space:nowrap}fo
 .num{font-size:80px}.lvn{font-size:20px}
 .week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.kick-r{display:block}.kick-dot{display:none}.fp{display:flex;flex-direction:column}.fp .assess,.fp .side,.fp .wire,.fp .wire ul,.fp .persp-band,.fp .quote-band{display:contents}.fp .cont{display:none}.fp .sbox{order:1;margin-top:12px}.fp .lead-x{order:2;border-top:1px solid #d6d9df;padding:16px 0;margin-top:18px}.fp .persp{order:3;border-top:2px solid #111214;padding-top:14px;margin-top:18px}.fp .persp:not(.open) .p2{display:none}.fp .persp:not(.open) .pmore{display:inline-block;margin-top:8px;font:12.5px 'Courier Prime',monospace;color:#5a5e65;background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.fp .wire-h{order:4}.fp .wire li{order:var(--o)}.fp .soa{order:22;margin:14px 0}.fp .quote{order:36;margin:6px 0 14px;border-top:1px solid #d6d9df;padding-top:14px}.fp .mid-sign{display:none}.nf-sign{flex-direction:column;gap:8px}.nf-sign .bb-form{width:100%}.beats{display:block;margin-top:4px;letter-spacing:.1em}.bdash,#wire-n,.d-only{display:none}.m-only{display:inline}/* founder, Dec. 6, 2026: on phones the beats replace the story count under The wire; a shorter signup line */.wire li{font-size:16px}.lph img{max-height:180px}.wire{gap:0}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
 .assess h2{font-size:29px}.assess .lede,.quote{font-size:18px}.stats{display:none}.tally .eq{margin-left:0}h2.rule{flex-direction:column;align-items:flex-start}
-.soa{padding:12px 0 10px}.soa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soa .pn{padding:8px 9px 10px}.soa .ro b{font-size:17px}.soa li:nth-child(n+4){display:none}.soa li.sk:nth-child(4),.soa li.sk:nth-child(5){display:grid}.soa .cr,.soa .ssrc,.r2 .sub{display:none}.sk{grid-template-columns:3.4em minmax(0,1fr) 3.9em;gap:6px}.mid-sign{flex-direction:column;gap:8px;align-items:stretch;text-align:center}.mid-sign .bb-form{width:100%}}.dl{max-width:680px;margin:0 auto}.dl .back{font:400 12.5px 'Courier Prime',monospace;margin:14px 0 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.soa{padding:12px 10px 10px}.soa-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 0}.soa .pn{padding:8px 9px 6px;border-left:0}.soa .pn:nth-child(odd){padding-left:0}.soa .pn:nth-child(even){border-left:1px solid var(--rule);padding-right:0}.soa .ro b{font-size:18px}.soa li:nth-child(n+4){display:none}.soa li.sk:nth-child(4),.soa li.sk:nth-child(5){display:grid}.soa .cr,.soa .ssrc,.r2 .mk,.sk svg,.sk>span:empty{display:none}.sk{grid-template-columns:3.2em minmax(0,1fr) 4.4em;gap:5px}.mid-sign{flex-direction:column;gap:8px;align-items:stretch;text-align:center}.mid-sign .bb-form{width:100%}}.dl{max-width:680px;margin:0 auto}.dl .back{font:400 12.5px 'Courier Prime',monospace;margin:14px 0 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .dl .st{font:400 12.5px 'Courier Prime',monospace;color:#5a5e65;text-align:center;margin:12px 0 10px}.dl .st b{color:#111214}
 .dl .mail{border:1px solid #d6d9df;margin:0 0 26px}
 .past{max-width:680px;margin:0 auto}.past ul{list-style:none;margin:0;padding:0}.past li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid #e3e5ea;margin:0;font:400 15px/1.4 'Courier Prime',monospace}
