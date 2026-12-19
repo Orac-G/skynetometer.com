@@ -358,17 +358,18 @@ document.querySelectorAll('.wk').forEach(w=>{const btn=w.querySelector('.wk-play
  const placeM=()=>{const c=corners();if(!c)return;const sz=m.offsetWidth||24;m.style.left=(c.L-c.W.left+sz/2+6)+'px';m.style.top=(c.B-c.W.top-sz/2-6)+'px'};
  // the sign-up pop-up, centre of the screen, after a full run (founder, Dec. 19, 2026): two versions under test, A the
  // newspaper card and B the instrument panel, picked per browser session (sessionStorage, no cookie; ?pop=a or ?pop=b forces);
- // shown once a visit, never to someone who has already signed up here; closes with the cross, Escape or a click outside
- const box=document.querySelector('.wk-pop');let pv='a',seen=false;
+ // shown after every full run (founder, Dec. 19, 2026: "They may want to see it again"; the same version each time), never to
+ // someone who has already signed up here; closes with the cross, Escape or a click outside
+ const box=document.querySelector('.wk-pop');let pv='a';
  if(box){document.body.appendChild(box);const q=location.search.match(/[?&]pop=(a|b)(?:&|$)/i);try{pv=sessionStorage.getItem('som-pop')||''}catch(_){}
-  if(q)pv=q[1].toLowerCase();if(pv!=='a'&&pv!=='b')pv=Math.random()<.5?'a':'b';try{sessionStorage.setItem('som-pop',pv);seen=!q&&!!sessionStorage.getItem('som-pop-seen')}catch(_){}
+  if(q)pv=q[1].toLowerCase();if(pv!=='a'&&pv!=='b')pv=Math.random()<.5?'a':'b';try{sessionStorage.setItem('som-pop',pv)}catch(_){}
   box.classList.add('v'+pv);const n=document.querySelector('.hero .num'),l=document.querySelector('.hero .lvn'),B={'CHILL':'#4fd08a','RESTLESS':'#bcd92f','UNEASY':'#f2b705','FEVERISH':'#ff8c42','JUDGMENT DAY':'#ff6b6b'};
   if(n&&l){const name=l.textContent.trim().toUpperCase();box.style.setProperty('--a',getComputedStyle(n).color);if(B[name])box.style.setProperty('--b',B[name]);
    box.querySelectorAll('.pn').forEach(e=>e.textContent=n.textContent.trim());box.querySelectorAll('.pl').forEach(e=>e.textContent=name)}
   else box.querySelectorAll('.rd,.pb .k').forEach(e=>e.remove());
   box.addEventListener('click',e=>{if(e.target===box||e.target.closest('.x'))hideB(true)});addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)hideB(true)})}
  const gcp=k=>{try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:'som-pop-'+k+'-'+pv,title:'Chart pop-up '+k+' (version '+pv.toUpperCase()+')',event:true})}catch(_){}};
- const showB=()=>{if(!box||seen)return;try{if(localStorage.getItem('bb-sub'))return}catch(_){}seen=true;try{sessionStorage.setItem('som-pop-seen','1')}catch(_){}
+ const showB=()=>{if(!box)return;try{if(localStorage.getItem('bb-sub'))return}catch(_){}
   box.hidden=false;requestAnimationFrame(()=>box.classList.add('on'));gcp('shown');const i=box.querySelector('.p'+pv+' input[type=email]');if(i)try{i.focus({preventScroll:true})}catch(_){}},
   hideB=by=>{if(!box||box.hidden)return;box.classList.remove('on');if(by)gcp('closed');setTimeout(()=>{box.hidden=true},250)};
  requestAnimationFrame(placeM);addEventListener('resize',placeM);
