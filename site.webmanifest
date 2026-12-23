@@ -1,7 +1,7 @@
 {
  "name": "Skynet-O-Meter",
  "short_name": "Skynet-O-Meter",
- "description": "How nervous should humanity be about AI today? Scored every hour, every day.",
+ "description": "How Sci-Fi is Today? Scored every hour, every day.",
  "start_url": "/",
  "display": "browser",
  "background_color": "#111214",

@@ -2,45 +2,45 @@
  "name": "Skynet-O-Meter",
  "source": "Skynet-O-Meter",
  "url": "https://skynetometer.com/",
- "question": "How nervous should humanity be about AI today?",
+ "question": "How Sci-Fi is Today?",
  "score": 69,
  "outOf": 100,
  "level": 4,
- "classification": "Feverish",
+ "classification": "Surreal",
  "change_24h": -1,
  "updated_at": "2026-12-23T11:14:22Z",
  "stale_after_minutes": 150,
  "methodology_version": 5,
- "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
- "note": "The Skynet-O-Meter is an editorial index of how much reason the AI news gives for concern, scored by a published formula. It is not a scientific measurement of AI risk and never a probability of harm.",
+ "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).",
+ "note": "The Skynet-O-Meter is an editorial index of how much the day's AI news feels like science fiction, scored by a published formula. It is not a scientific measurement of AI risk and never a probability of harm.",
  "levels": [
   {
    "level": 1,
-   "name": "Chill",
+   "name": "Routine",
    "from": 0,
    "to": 19
   },
   {
    "level": 2,
-   "name": "Restless",
+   "name": "Curious",
    "from": 20,
    "to": 39
   },
   {
    "level": 3,
-   "name": "Uneasy",
+   "name": "Uncanny",
    "from": 40,
    "to": 59
   },
   {
    "level": 4,
-   "name": "Feverish",
+   "name": "Surreal",
    "from": 60,
    "to": 79
   },
   {
    "level": 5,
-   "name": "Judgment Day",
+   "name": "Full Sci-Fi",
    "from": 80,
    "to": 100
   }

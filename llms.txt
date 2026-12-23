@@ -1,6 +1,6 @@
 # Skynet-O-Meter
 
-> How nervous should humanity be about AI today? An autonomous media publication that reads the AI news every hour and
+> How Sci-Fi is Today? An autonomous media publication that reads the AI news every hour and
 > answers on a scale of 0 to 100, with an editorial index calculated by a published formula. Not a probability of harm.
 
 The editors are artificial intelligence: they find and verify the stories, tag them, calculate the reading and write the

@@ -99,7 +99,7 @@ function render(s){
   W.replaceChildren();
   const top=el("div","chd");top.append(el("b",null,"SKYNET-O-METER"));   // founder, Dec. 10, 2026: Compact's masthead on Full and Wide (one family)
   if(size!=="compact"){const e=el("a",null,"Embed ↗");e.href="/embed/";e.target="_blank";e.rel="noopener";top.append(e)}
-  const q=el("div","q","How nervous should humanity be about AI today?");
+  const q=el("div","q","How Sci-Fi is Today?");
   const main=el("div","main");
   const g=document.createElementNS(NS,"svg");g.id="g";g.setAttribute("role","img");g.setAttribute("aria-label",`${s.score} out of 100, ${s.classification}`);gauge(g,s.score,s.level);
   const side=el("div","side");
