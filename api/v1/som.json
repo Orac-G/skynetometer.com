@@ -3,12 +3,12 @@
  "source": "Skynet-O-Meter",
  "url": "https://skynetometer.com/",
  "question": "How Sci-Fi is Today?",
- "score": 69,
+ "score": 65,
  "outOf": 100,
  "level": 4,
  "classification": "Surreal",
- "change_24h": 0,
- "updated_at": "2026-12-23T12:15:27Z",
+ "change_24h": -10,
+ "updated_at": "2026-12-23T13:14:28Z",
  "stale_after_minutes": 150,
  "methodology_version": 5,
  "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).",
@@ -46,10 +46,6 @@
   }
  ],
  "history": [
-  {
-   "t": "2026-12-16T12:15:57Z",
-   "score": 74
-  },
   {
    "t": "2026-12-16T13:14:40Z",
    "score": 70
@@ -721,6 +717,10 @@
   {
    "t": "2026-12-23T12:15:27Z",
    "score": 69
+  },
+  {
+   "t": "2026-12-23T13:14:28Z",
+   "score": 65
   }
  ],
  "history_note": "Hourly readings for up to 7 days, from when the current formula started.",
