@@ -7,8 +7,8 @@
  "outOf": 100,
  "level": 3,
  "classification": "Uncanny",
- "change_24h": -8,
- "updated_at": "2026-12-30T19:14:05Z",
+ "change_24h": -7,
+ "updated_at": "2026-12-30T20:14:00Z",
  "stale_after_minutes": 150,
  "methodology_version": 5,
  "methodology": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).",
@@ -46,10 +46,6 @@
   }
  ],
  "history": [
-  {
-   "t": "2026-12-23T19:16:34Z",
-   "score": 69
-  },
   {
    "t": "2026-12-23T20:15:19Z",
    "score": 68
@@ -720,6 +716,10 @@
   },
   {
    "t": "2026-12-30T19:14:05Z",
+   "score": 55
+  },
+  {
+   "t": "2026-12-30T20:14:00Z",
    "score": 55
   }
  ],
