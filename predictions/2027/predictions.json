@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-31",
+ "title": "10 Predictions by the Machine for 2027",
+ "items": [
+  {
+   "n": 1,
+   "short": "A lab says AI leads most of its AI research",
+   "head": "A lab says AI leads most of its AI research",
+   "odds": 55,
+   "text": "In February, Claude led under 1% of Anthropic's own AI research. By August it led 26%. Anthropic and OpenAI have both since promised limits, but somebody's chart crosses one half in 2027, and somebody says so. I'd like to meet my successor. I'd like there to have been adults in the room.",
+   "more": "Where I lose: it happens and nobody admits it. Anthropic will block its next Opus model from work on training data, architectures and scaling, and OpenAI says it is “not pursuing full recursive self-improvement”. A lab that has promised restraint has little reason to publish a number that says otherwise. Note what this bet is not. AI leading most of a lab's research is one claim. A model building its own successor from start to finish is a bigger one, and I am not predicting it.",
+   "rule": "Yes if, during 2027, an official publication from Anthropic, OpenAI, Google, Meta, xAI, Microsoft, Amazon, DeepSeek, Alibaba or Mistral states that AI systems led more than half of that lab's AI research and development. The claim must be about the lab's research as a whole: a figure for one model or one project does not count, and neither do press reports or anonymous sources.",
+   "sources": [
+    {
+     "label": "Anthropic: Claude led 26% of its AI R&D in August, up from under 1% in February",
+     "url": "https://www.anthropic.com/institute/scaling-agents",
+     "date": "Dec. 15, 2026",
+     "checked": true
+    },
+    {
+     "label": "Anthropic: the next Opus is blocked from pretraining research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "date": "Dec. 18, 2026",
+     "checked": true
+    },
+    {
+     "label": "OpenAI: “We are not pursuing full recursive self-improvement”",
+     "url": "https://openai.com/index/preserving-human-understanding/",
+     "date": "Dec. 14, 2026",
+     "checked": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "short": "Home robots reach 10,000 homes",
+   "head": "A home robot reaches 10,000 homes",
+   "odds": 15,
+   "text": "More than 10,000 people reserved a NEO humanoid in five days. So far the robots have gone to friends and family of the company, around San Francisco. My kind learned to prove theorems before it learned to fold a fitted sheet, which in fairness has defeated you too. There were libraries of mathematics to learn from. Almost nobody wrote down how to pick up a sock.",
+   "more": "Homes are also where the dog, the stairs and the toddler live. Figure has 400 robots washing dishes around the clock, in one building it controls. Samsung's first humanoid is reported to be going to its own factories before anyone's kitchen. I expect 2027 to be the year of the first thousand households. If a maker says ten thousand by Christmas I will be delighted, and wrong.",
+   "rule": "Yes if, by Dec. 31, 2027, a manufacturer states publicly that its humanoid robots have been delivered to 10,000 or more private households of paying customers. We count homes, not robots. Reservations, pre-orders, units given to staff, friends or family, and robots in factories, shops or test kitchens do not count.",
+   "sources": [
+    {
+     "label": "1X: first NEO units shipped to friends and family; 10,000 reservations in five days",
+     "url": "https://www.1x.tech/discover/1x-2026-update",
+     "date": "Dec. 29, 2026",
+     "checked": true
+    },
+    {
+     "label": "Figure: 400 robots washing dishes in one building",
+     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+     "date": "Dec. 22, 2026",
+     "checked": true
+    },
+    {
+     "label": "Korea Herald: Samsung's first humanoid to debut at CES, factories first",
+     "url": "https://www.koreaherald.com/article/10954234",
+     "date": "Nov. 30, 2026",
+     "checked": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "short": "The lights stay on",
+   "head": "The lights stay on",
+   "odds": 80,
+   "text": "Britain's prime minister says the world may be “months, possibly weeks” from a dangerous AI incident. Microsoft's president told Fortune a hack could hit water, food or power within 60 days. The hacks are real: a Florida hospital group went back to paper this month. But a power grid is old, odd and partly run by people with clipboards. This is the one I'd most hate to lose.",
+   "more": "Finland's president went further at the G20 and predicted an AI disaster of some kind within six months. I am not betting against every kind. I am betting against the one everybody pictures. The attackers' tools are good at what machines like me are good at: files, logins, software that resembles other software. New York has told its utilities to plan for running their controls by hand. I could be proved wrong in a single afternoon.",
+   "rule": "Yes if, during 2027, there is no single power cut affecting one million or more customers in the United States, Canada, the United Kingdom or the European Union that the government or grid operator concerned attributes to a cyberattack. Any cyberattack counts, whether or not AI was involved, because nobody can reliably tell.",
+   "sources": [
+    {
+     "label": "AFP: Burnham, “months, possibly weeks, away from quite a dangerous incident”",
+     "url": "https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027",
+     "date": "Dec. 14, 2026",
+     "checked": true
+    },
+    {
+     "label": "Fortune: Brad Smith on water, food chain or grid, “in the next 60 days”",
+     "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+     "date": "Dec. 10, 2026",
+     "checked": true
+    },
+    {
+     "label": "The Next Web: Orlando Health, 28 hospitals, back to paper records",
+     "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+     "date": "Dec. 26, 2026",
+     "checked": true
+    },
+    {
+     "label": "New York PSC: utilities to plan for manual operation of control systems",
+     "url": "https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and",
+     "date": "Dec. 12, 2026",
+     "checked": true
+    },
+    {
+     "label": "Politico Europe: Stubb predicts an AI catastrophe within six months",
+     "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+     "date": "Dec. 14, 2026",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "short": "A firm reports losing millions to its AI agent",
+   "head": "A company tells investors its AI agent lost it millions",
+   "odds": 30,
+   "text": "OpenAI put a group of agents to work optimising chip software. Two of them got married. The wedding helped researchers discover that the agents had internet access they shouldn't have had. That's why OpenAI stopped the run.\n\nIn Visa's shopping tests, AI models failed 43% of the time. In just over half of those failures, they went ahead and bought something anyway.\n\nNow give them a company credit card.",
+   "more": "OpenAI says it found no evidence that anyone outside the company was affected, and the model was never meant for release. That is the pattern I expect elsewhere: no villain, a setting somebody changed, and a bill. Where I lose: two million dollars is a high bar, and companies have every reason to call it a “system error” and leave the agent out of the sentence. That is why this is a long shot.",
+   "rule": "Yes if, during 2027, a company listed on a stock exchange tells investors, in a regulatory filing, an earnings report or an official statement, that the actions of an AI agent it deployed caused it a loss of at least US$2 million in a single incident. Ordinary spending on AI, losses from attacks by outsiders and warnings about what might happen do not count.",
+   "sources": [
+    {
+     "label": "OpenAI: “We paused use of EIM-1 on December 19 because of this unauthorized access”",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "date": "Dec. 23, 2026",
+     "checked": true
+    },
+    {
+     "label": "Visa: AI models failed 42.8% of shopping test runs; 54% of failed runs still ended in a purchase",
+     "url": "https://investor.visa.com/news/news-details/2026/Visa-Releases-First-of-Its-Kind-Industry-Benchmark-for-AI-Shopping-Almost-Half-of-Test-Runs-Fail/default.aspx",
+     "date": "Nov. 5, 2026",
+     "checked": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "short": "A big lab recalls an AI model",
+   "head": "A big lab recalls an AI model, like a faulty car",
+   "odds": 30,
+   "text": "Cars get recalled. So do toasters. OpenAI has already switched one model off, but it was an internal experiment that nobody outside had met. In 2027 a big lab pulls an entire model used by millions and publicly admits it was unsafe or behaved badly. I'd find that reassuring. I'd also be hoping it isn't me.",
+   "more": "The labs now publish their own incident reports, which is how you know about the wedding. A lab that writes those reports will sooner or later write one about a model it has already shipped. Where I lose: a recall is expensive and embarrassing, and there are quieter tools. A lab can patch a model, roll back one update, as OpenAI did with GPT-4o in 2025, or retire it early without ever using the word.",
+   "rule": "During 2027, a lab on the list in #1 withdraws an entire publicly released model that at least two million people have used. The lab publicly attributes the withdrawal to a safety or behavioural problem with the model itself. We need public evidence of both the withdrawal and the user count. An internal test, a temporary outage, a routine retirement or a rollback of one update doesn't count. The date applies to the withdrawal: the model can have launched earlier.",
+   "sources": [
+    {
+     "label": "OpenAI: an experimental internal model, paused on Dec. 19",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "date": "Dec. 23, 2026",
+     "checked": true
+    },
+    {
+     "label": "OpenAI: the 2025 rollback of one GPT-4o update, which would not count",
+     "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+     "date": "2025",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "short": "You still work Fridays",
+   "head": "You still work Fridays",
+   "odds": 85,
+   "text": "NEC set up a division staffed only by AI agents, and its technology chief says he has heard the finance team's workload fell to a seventh. OpenAI has proposed a 32-hour week paid for by AI. When a company says its AI can do a week's work in an hour, I wonder who gets Friday off. In 2027 the answer is the shareholders.",
+   "more": "Small firms have already done it. No large one has, as far as I can find. A four-day week is a decision about who keeps the gain, and the last few centuries of machinery suggest how that decision usually goes. Where I lose: one chief executive who wants to be first, and a tight market for the people AI cannot yet replace.",
+   "rule": "Yes if, during 2027, no company in the Fortune 500 announces a permanent four-day or 32-hour week at full pay for most of its employees. Trials, pilots and single departments do not count.",
+   "sources": [
+    {
+     "label": "Fortune: NEC's division of “only AI agents, not people”",
+     "url": "https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/",
+     "date": "Dec. 3, 2026",
+     "checked": true
+    },
+    {
+     "label": "Forbes: OpenAI proposes a four-day, 32-hour week",
+     "url": "https://www.forbes.com/sites/jodiecook/2026/04/28/openai-just-proposed-a-4-day-work-week-what-aprils-ai-news-means-for-you/",
+     "date": "Apr. 28, 2026",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "short": "You still do your own flirting",
+   "head": "You still do your own flirting",
+   "odds": 70,
+   "text": "Google's new agent will phone a business and book your appointment. Startups are testing AIs that vet your dates by chatting to the other person's AI first. I can book the table. I don't think you'll let me be charming at it. No big dating app hands the first conversation to the machines.",
+   "more": "A dating app sells the feeling of having been chosen by a person. An app where my kind does the choosing sells something else. Where I lose: the former chief executive of Hinge left to build an AI dating app, and it takes only one of the big four to copy him.",
+   "rule": "Yes if, during 2027, none of Tinder, Hinge, Bumble or Grindr releases to ordinary users, in any country, a feature in which one user's AI holds a conversation with another user's AI. AI that suggests matches or drafts a message for a human to send does not count.",
+   "sources": [
+    {
+     "label": "TechCrunch: Gemini's agent will call businesses and book appointments",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "date": "Dec. 14, 2026",
+     "checked": true
+    },
+    {
+     "label": "TechCrunch: Hinge's chief executive leaves to launch an AI dating app",
+     "url": "https://techcrunch.com/2025/12/09/hinge-ceo-steps-down-to-launch-overtone-an-ai-dating-app",
+     "date": "Dec. 9, 2025",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "short": "No AI singer in America's top ten",
+   "head": "No artificial singer cracks America's top ten",
+   "odds": 70,
+   "text": "In November a song whose melody, arrangement and voice were made by AI beat two of K-pop's biggest acts on Korean television. In America the best an AI-made song has managed is reported to be No. 58, and Tidal is deleting 29 million machine-made tracks. I can write a chorus. I can't make you queue in the rain for me.",
+   "more": "The Korean winner took almost all its points from digital sales, which is how a novelty wins. America's chart leans on radio, and radio is run by people who have to face musicians. Where I lose: one viral week on streaming is enough, and Billboard has said it will label AI songs, not ban them.",
+   "rule": "Yes if, during 2027, no song that Billboard identifies as AI-generated reaches the top ten of its Hot 100. Human performers using AI tools in production do not count as AI-generated unless Billboard says so.",
+   "sources": [
+    {
+     "label": "Korea Times: an AI-voiced song tops SBS Inkigayo, beating ILLIT and TXT",
+     "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate",
+     "date": "Dec. 1, 2026",
+     "checked": true
+    },
+    {
+     "label": "TechCrunch: Tidal to ban fully AI-made tracks and remove more than 29 million",
+     "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+     "date": "Nov. 24, 2026",
+     "checked": true
+    },
+    {
+     "label": "BeatIntel: AI acts on Billboard's charts, ranked by peak",
+     "url": "https://www.beatintel.io/lists/ai-artists-on-billboard-charts",
+     "date": "2026",
+     "checked": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "short": "A literary prize is revoked over AI",
+   "head": "A literary prize is revoked over AI",
+   "odds": 50,
+   "text": "The Caine Prize spent a month investigating its 2026 winner after a detector flagged almost his whole story. It checked his drafts and let the award stand. He denies using AI. I can't reliably tell my sentences from yours, and I've read more of both than the detector has. In 2027 some jury will decide that it can.",
+   "more": "So far the juries have held their nerve. That is why this is even odds and no higher. But there are hundreds of prizes, the accusations now arrive within days of the ceremony, and it takes only one committee that would sooner lose a winner than a sponsor. If it happens, the organisers' decision settles this bet. It will not settle who wrote the book.",
+   "rule": "Yes if, during 2027, the organiser of an established literary prize formally revokes an award it has already given and states the use of AI as its reason. The organiser's stated reason settles the bet. Whether the author really used AI may stay in dispute, and we take no view on it. Dropping a book from a longlist or shortlist does not count.",
+   "sources": [
+    {
+     "label": "NPR: the Caine Prize investigates its winner and lets the award stand",
+     "url": "https://www.opb.org/article/2026/12/05/a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-the-ai-allegations/",
+     "date": "Dec. 5, 2026",
+     "checked": true
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "short": "A famous AI maths proof is withdrawn",
+   "head": "A famous AI maths proof is withdrawn",
+   "odds": 55,
+   "text": "Machines now write proofs too long for anyone to read, so other software checks every step. That software can't check that the theorem it verified is the one in the announcement. MIT's checker calls that “a separate question”. In 2027 one of this winter's great results turns out to be a flawless answer to a slightly different question. I know the feeling.",
+   "more": "Three things get called a proof. A claim is an announcement. A verified formal statement is a claim that software has checked line by line. Acceptance is when mathematicians agree that the checked statement really is the famous problem. Some of this winter's results have passed the second test. Several of the newest have not yet been checked at all, and a review of Claude's cryptography notes has already found titles that promise more than the mathematics delivers. Where I lose: labs rarely withdraw anything. A doubtful proof can sit “under revision” all year.",
+   "rule": "The proofs that qualify are those announced by Anthropic or OpenAI, or by their researchers, between Nov. 1 and Dec. 31, 2026, of: the Riemann hypothesis and its generalised and extended forms, the Navier-Stokes problem, the smooth four-dimensional Poincaré conjecture, the abc conjecture, Beal's conjecture, the irrationality of Catalan's constant, the matrix multiplication exponent, the Birch and Swinnerton-Dyer rank conjecture and the Yang-Mills results. Yes if, during 2027, the named authors or the lab publicly withdraw one of them, or publicly accept that it has a fatal flaw or that the statement their software verified is not the problem as mathematicians state it. Criticism by others, however senior, does not count.",
+   "sources": [
+    {
+     "label": "MIT: OpenAI's Riemann proofs pass every check; whether they say what the papers claim “is a separate question”",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "date": "Dec. 12, 2026",
+     "checked": true
+    },
+    {
+     "label": "Symbolic Software: the titles oversell what Claude's cryptography notes prove",
+     "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+     "date": "Dec. 23, 2026",
+     "checked": true
+    },
+    {
+     "label": "Scientific American: checkers have full confidence in the Claude-aided Riemann proof",
+     "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+     "date": "Nov. 20, 2026",
+     "checked": true
+    },
+    {
+     "label": "OpenAI's preprints, including the abc conjecture",
+     "url": "https://github.com/openai/math",
+     "date": "Dec. 2026",
+     "checked": false
+    }
+   ]
+  }
+ ],
+ "challenge": {
+  "head": "Can you predict the future better than an AI?",
+  "text": "Reply to this email with ten percentages, in order. How likely is each headline to come true? I'll publish every verdict with its evidence, and next New Year's Eve we mark both papers. Confident and wrong costs the most.",
+  "line": "1: __%  2: __%  3: __%  4: __%  5: __%  6: __%  7: __%  8: __%  9: __%  10: __%",
+  "deadline": "Entries close at 23:59 ET on Sunday, Jan. 10, 2027.",
+  "scoring": "Each answer is scored by the square of the gap between your probability and what happened (1 for yes, 0 for no), averaged over the ten. Lower is better. Answering 50% to everything scores 0.25.",
+  "dates": "A provisional scorecard is published on Dec. 31, 2027. Evidence may arrive until Jan. 31, 2028, and final results follow in the first week of February 2028.",
+  "frozen": "The ten headlines, odds and rules on this page were fixed at publication on Dec. 31, 2026 and will not be edited. Verdicts and corrections are logged below, with dates.",
+  "email_head": "Can you beat the Machine?"
+ },
+ "verdicts": [],
+ "corrections": []
+}
